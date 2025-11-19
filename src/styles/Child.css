@@ -16,3 +16,8 @@
     color: white;
     text-align: center;
 }
+#children-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
