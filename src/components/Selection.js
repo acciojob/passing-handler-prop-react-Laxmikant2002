@@ -12,7 +12,7 @@ const Selection = (props) => {
 
     return (
         <div 
-        className= "fix-box"
+        className="fix-box"
         style={selectionStyle}
         onClick={() => applyColor(updateSelectionStyle)}
         >
